@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Actividad 04 · Consumo de API con Axios</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- CDN de Axios -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Directorio de Usuarios</h1>
+    <p>Consumo de JSONPlaceholder API con Axios y async/await</p>
+  </header>
+
+  <main>
+    <!-- Mensaje de estado (Carga / Error) -->
+    <div id="status" class="status">Cargando...</div>
+
+    <!-- Contenedor de tarjetas -->
+    <section id="users-container" class="grid"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
